@@ -41,7 +41,21 @@ The colours. Each subject brings its own palette, with two accents at most and o
 
 ![The same slide three times, in three palettes. The frame stays the same](images/palettes.jpg)
 
-To change the whole deck at once: **Design**, **Variants**, **Colors**, **Customize Colors**.
+To change the whole deck at once: **Design**, **Colors**, **Customize Colors**. In some versions of PowerPoint, open **Variants** first.
+
+| In my slides | In the PowerPoint window |
+| --- | --- |
+| Ground, the background | Dark 1 |
+| Text | Light 1 |
+| Cards | Dark 2 |
+| Small text | Light 2 |
+| Accent A, the process | Accent 1 |
+| Accent B, the one thing to remember | Accent 2 |
+| Signal, problems only | Accent 3 |
+| A third colour, for a third part or person | Accent 4 |
+| Muted, footer and notes | Accent 5 |
+
+For a light deck, put the light colour in Dark 1 and the dark colour in Light 1.
 
 ## How to use it
 
